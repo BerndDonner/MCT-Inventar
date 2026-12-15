@@ -29,7 +29,8 @@
       "PDF-Druck enthält zahlreiche leere Antwort- und Fotoplatzhalter. Originalfotos waren teilweise separat verfügbar. Ungeklärte Typen, nicht einzeln geprüfte Mengen und nicht erfasste Bestände bleiben offen. Keine vollständige physische oder elektrische Prüfung.",
       "Nachtrag 15.12.2026: 001.01-01 erneut gezählt, 28 statt 27. Frühere technische Detailbeschreibungen wieder aufgenommen; Buzzer-Typzuordnung ausdrücklich unbestätigt.",
       "Nachtrag 15.12.2026: Wiedergefundener Originalchat klärt die frühere AMG8833-Identifikation in 001.08 anhand der berichteten Chipbeschriftung P / 33 / 228193; zweites Exemplar als baugleich angenommen, Originalität unbestätigt.",
-      "Vollständigerer Textabgleich 15.12.2026: historische JSON-Blöcke und spätere Korrekturen aus erneut bereitgestelltem Chat wiederhergestellt. Die beiden Renesas-Pmods waren beschrieben, aber ausdrücklich noch nicht eingerechnet; die Frage nach gemeinsamer Lagerung in 001.09 blieb unbeantwortet. Ihre Lagerorte werden als ungeklärt geführt; beide Teile verbleiben im Bestand. Historische Summe 627 + 2 Pmods + 1 Nachzählung = 630. Technische Eigenschaften aus dem Originalchat sind keine erneute Bauteilprüfung."
+      "Vollständigerer Textabgleich 15.12.2026: historische JSON-Blöcke und spätere Korrekturen aus erneut bereitgestelltem Chat wiederhergestellt. Die beiden Renesas-Pmods waren beschrieben, aber ausdrücklich noch nicht eingerechnet; die Frage nach gemeinsamer Lagerung in 001.09 blieb unbeantwortet. Ihre Lagerorte werden als ungeklärt geführt; beide Teile verbleiben im Bestand. Historische Summe 627 + 2 Pmods + 1 Nachzählung = 630. Technische Eigenschaften aus dem Originalchat sind keine erneute Bauteilprüfung.",
+      "Nachtrag 15.12.2026: Nutzer bestätigt ausdrücklich beide Renesas-Pmods in 001.09; damit ist die zuvor offene Lageradresse geklärt. Kiste 001: 122 Stück; Gesamtbestand unverändert 630 Einzelteile."
     ],
     "audit_date": "2026-12-15",
     "audited_entry_count": 111,
@@ -363,9 +364,8 @@
       "quantity": 1,
       "location": {
         "site": "privat",
-        "crate": null,
-        "box": null,
-        "description": "Lageradresse ungeklärt; 001.09 früher vermutet, im Originalchat nicht bestätigt"
+        "crate": 1,
+        "box": 9
       },
       "record_status": "reviewed",
       "functional_test": "not_documented",
@@ -384,7 +384,7 @@
       },
       "part_number": "US159-1",
       "manufacturer": "Renesas",
-      "notes": "Foto 1000016106.jpg zeigt RENESAS BLUETOOTH US159-1. Beide DA14531- und DA14535-Varianten verwenden diese PCB-Kennung; genaue Funkmodulvariante nicht sicher lesbar. Ein Exemplar laut ursprünglichem Chat. Die Nachfrage nach gemeinsamer Lagerung in 001.09 blieb unbeantwortet. Originalchat identifizierte US159-DA14531EVZ; exakte Variante bleibt mangels eindeutiger Modulbeschriftung Kandidat.",
+      "notes": "Foto 1000016106.jpg zeigt RENESAS BLUETOOTH US159-1. Beide DA14531- und DA14535-Varianten verwenden diese PCB-Kennung; genaue Funkmodulvariante nicht sicher lesbar. Ein Exemplar laut ursprünglichem Chat. Lageradresse 001.09 am 15.12.2026 nachträglich ausdrücklich vom Nutzer bestätigt. Originalchat identifizierte US159-DA14531EVZ; exakte Variante bleibt mangels eindeutiger Modulbeschriftung Kandidat.",
       "sources": [
         "https://www.renesas.com/en/design-resources/boards-kits/us159-da14535evz",
         "https://www.renesas.com/en/document/mat/us159-da14531evz-evaluation-board-manual"
@@ -397,9 +397,8 @@
       "quantity": 1,
       "location": {
         "site": "privat",
-        "crate": null,
-        "box": null,
-        "description": "Lageradresse ungeklärt; 001.09 früher vermutet, im Originalchat nicht bestätigt"
+        "crate": 1,
+        "box": 9
       },
       "record_status": "reviewed",
       "functional_test": "not_documented",
@@ -417,7 +416,7 @@
       },
       "part_number": "QCIOT-ICM42670POCZ",
       "manufacturer": "Renesas",
-      "notes": "Foto 1000016104.jpg zeigt Renesas-Pmod mit QCIOT-ICM42670POCZ-Aufdruck. Ein Exemplar laut ursprünglichem Chat. Die Nachfrage nach gemeinsamer Lagerung in 001.09 blieb unbeantwortet. Spannungsbereich bezieht sich auf den Sensor; Boardversorgung separat prüfen.",
+      "notes": "Foto 1000016104.jpg zeigt Renesas-Pmod mit QCIOT-ICM42670POCZ-Aufdruck. Ein Exemplar laut ursprünglichem Chat. Lageradresse 001.09 am 15.12.2026 nachträglich ausdrücklich vom Nutzer bestätigt. Spannungsbereich bezieht sich auf den Sensor; Boardversorgung separat prüfen.",
       "sources": [
         "https://www.renesas.com/en/design-resources/boards-kits/qciot-icm42670pocz"
       ]
