@@ -4,7 +4,7 @@ Bauteile für Mikrocontrollertechnik und Messtechnik. Datenbasis: `inventory.jso
 
 ## Stand 15.12.2026
 
-Nachprüfung der rekonstruierten Erstfassung anhand des Chat-PDFs und vorhandener Originalfotos: 111 Zeilen, 630 Stück (nach erneuter Zählung in 001.01); separat 1 Kondensatorsortiment mit 24 Werten und nominal 600 Stück. Die ursprüngliche Zählung (101 Zeilen, 627 Stück) war nicht vollständig: zwei Module in 001.09 fehlten. Varianten werden teilweise getrennt geführt. Siehe `AUDIT-2026-12-15.md`. Keine vollständige physische Bestandsprüfung; weitere Kabel, LEDs und der Schulbestand fehlen. Unbekannt bedeutet nicht null Stück. Quellen und offene technische Angaben stehen am jeweiligen Eintrag.
+Nachprüfung der rekonstruierten Erstfassung anhand des Chat-PDFs und vorhandener Originalfotos: 111 Zeilen, 630 Stück (nach erneuter Zählung in 001.01); separat 1 Kondensatorsortiment mit 24 Werten und nominal 600 Stück. Die ursprüngliche Zählung (101 Zeilen, 627 Stück) war nicht vollständig: zwei beschriebene Renesas-Pmods noch nicht eingerechnet waren; deren Lageradresse ist offen. Varianten werden teilweise getrennt geführt. Siehe `AUDIT-2026-12-15.md`. Keine vollständige physische Bestandsprüfung; weitere Kabel, LEDs und der Schulbestand fehlen. Unbekannt bedeutet nicht null Stück. Quellen und offene technische Angaben stehen am jeweiligen Eintrag.
 
 ## Datenmodell
 
