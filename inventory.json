@@ -1,0 +1,2070 @@
+{
+  "$schema": "./inventory.schema.json",
+  "schema_version": 1,
+  "as_of": "2026-12-15",
+  "record_status": "reconstructed_needs_review",
+  "sites": {
+    "privat": {
+      "label": "Privat",
+      "coverage": "partial"
+    },
+    "schule": {
+      "label": "Schule",
+      "coverage": "not_yet_catalogued"
+    }
+  },
+  "reconciliation": {
+    "previous_reported_entry_count": 101,
+    "previous_reported_individual_quantity": 627,
+    "reconstructed_entry_count": 109,
+    "reconstructed_individual_quantity": 627,
+    "notes": [
+      "Abgleich der vollständigen Stücksumme erfolgreich; frühere Gruppierung der Einträge nicht vollständig wiederherstellbar. Varianten sind in dieser Fassung teilweise als eigene Einträge erfasst.",
+      "Früherer Zwischenstand vor Kiste 2: 113 Stück; rekonstruierte Kiste 1 vor späteren Zugängen: 108 Stück. Die Differenz von 5 entspricht den bereits erfassten Black Pill in Kiste 2, Box 3; dies ist eine plausible Erklärung, keine gesicherte ursprüngliche Zählweise.",
+      "Ende Kiste 2 vor den späteren Zugängen: 292 Stück; nach Kiste 3 Box 12 einschließlich bereits erfasster Box 13: 380 Stück.",
+      "Keine erneute physische Bestandsprüfung durchgeführt. Historische technische Angaben sind nicht durchgängig neu verifiziert.",
+      "Weitere Kabel, LEDs und Schulbestand noch nicht erfasst."
+    ]
+  },
+  "items": [
+    {
+      "id": "001.01-01",
+      "name": "8-bit Shift Register",
+      "category": "logic",
+      "quantity": 27,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 1
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "interface": "serial in / parallel out",
+        "storage_register": true
+      },
+      "part_number": "SN74HC595N"
+    },
+    {
+      "id": "001.02-01",
+      "name": "Potentiometer P103",
+      "category": "passive",
+      "quantity": 11,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 2
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "resistance_ohm": 10000
+      }
+    },
+    {
+      "id": "001.02-02",
+      "name": "Potentiometer mit langer Achse",
+      "category": "passive",
+      "quantity": 3,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 2
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "resistance_ohm": 10000
+      }
+    },
+    {
+      "id": "001.03-01",
+      "name": "4-poliges Kabel",
+      "category": "cable",
+      "quantity": 15,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 3
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "length_cm": 10
+      }
+    },
+    {
+      "id": "001.04-01",
+      "name": "Spannungsreferenz-Modul",
+      "category": "analog",
+      "quantity": 2,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 4
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "part_number": "AD584-M"
+    },
+    {
+      "id": "001.05-01",
+      "name": "Potentiometer B50K",
+      "category": "passive",
+      "quantity": 9,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 5
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "resistance_ohm": 50000,
+        "taper": "linear (B marking)"
+      }
+    },
+    {
+      "id": "001.06-01",
+      "name": "Stepper Motor Driver mit Kühlkörper",
+      "category": "motor_driver",
+      "quantity": 4,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 6
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "part_number": "DRV8825"
+    },
+    {
+      "id": "001.06-02",
+      "name": "Stepper Motor Driver ohne Kühlkörper",
+      "category": "motor_driver",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 6
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "part_number": "DRV8825"
+    },
+    {
+      "id": "001.07-01",
+      "name": "Adapterkabel",
+      "category": "cable",
+      "quantity": 9,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 7
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "notes": "Steckertyp aus Zwischenstand nicht wiederhergestellt."
+    },
+    {
+      "id": "001.08-01",
+      "name": "IR Thermal Array Sensor",
+      "category": "sensor",
+      "quantity": 2,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 8
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "array": [
+          8,
+          8
+        ]
+      },
+      "part_number": "AMG8833"
+    },
+    {
+      "id": "001.09-01",
+      "name": "Bluetooth-Modul",
+      "category": "communication",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 9
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "part_number": "HC-05"
+    },
+    {
+      "id": "001.10-01",
+      "name": "Grove/Dupont-Adapterkabel",
+      "category": "cable",
+      "quantity": 9,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 10
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {}
+    },
+    {
+      "id": "001.11-01",
+      "name": "Renesas Development Board",
+      "category": "microcontroller",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 11
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "part_number": "FPB-RA6E2 V2",
+      "manufacturer": "Renesas",
+      "notes": "Typ aus detailliertem Zwischenstand; spätere generische Zusammenfassung nannte STM32/ESP32."
+    },
+    {
+      "id": "001.11-02",
+      "name": "ESP32-Modul",
+      "category": "microcontroller",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 11
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "part_number": "ESP32-WROOM-32E"
+    },
+    {
+      "id": "001.11-03",
+      "name": "4×4 Membrane Matrix Keypad",
+      "category": "input",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 11
+      },
+      "record_status": "documented",
+      "functional_test": "not_documented",
+      "specifications": {
+        "rows": 4,
+        "columns": 4,
+        "pins": 8
+      },
+      "notes": "Aus Platzgründen bei Mikrocontrollern. Pinreihenfolge nicht verifiziert."
+    },
+    {
+      "id": "001.12-01",
+      "name": "LED-Ampelmodul",
+      "category": "display",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 12
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {}
+    },
+    {
+      "id": "001.13-01",
+      "name": "8-channel bidirectional Level Shifter",
+      "category": "logic",
+      "quantity": 5,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 13
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "part_number": "TXS0108E",
+      "manufacturer": "Texas Instruments"
+    },
+    {
+      "id": "001.14-01",
+      "name": "4-poliges Adapterkabel",
+      "category": "cable",
+      "quantity": 11,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 14
+      },
+      "record_status": "documented",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "notes": "Vermutlich Grove auf Dupont Male ohne Rastnase; 1 + 10 Zugang. Rastermaß und Länge unbekannt."
+    },
+    {
+      "id": "001.15-01",
+      "name": "PIR Motion Sensor",
+      "category": "sensor",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 15
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "part_number": "HC-SR501"
+    },
+    {
+      "id": "001.16-01",
+      "name": "Debug Adapter",
+      "category": "programmer",
+      "quantity": 2,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 16
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "part_number": "ST-LINK V2"
+    },
+    {
+      "id": "001.16-02",
+      "name": "AVR ISP Programmer",
+      "category": "programmer",
+      "quantity": 2,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 16
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "part_number": "USBasp"
+    },
+    {
+      "id": "001.17-01",
+      "name": "Capacitive Touch Sensor",
+      "category": "sensor",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 17
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "part_number": "TTP223-BA6"
+    },
+    {
+      "id": "002.01-01",
+      "name": "Breadboard Power Supply Module",
+      "category": "power",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 1
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "part_number": "MB102"
+    },
+    {
+      "id": "002.02-01",
+      "name": "Wasserstandssensor",
+      "category": "sensor",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 2
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "part_number": "HW-038"
+    },
+    {
+      "id": "002.02-02",
+      "name": "Bodenfeuchtesensor",
+      "category": "sensor",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 2
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "manufacturer": "Funduino"
+    },
+    {
+      "id": "002.03-01",
+      "name": "Black Pill V3.0",
+      "category": "microcontroller",
+      "quantity": 5,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 3
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "part_number": "STM32F411CEU6",
+      "manufacturer": "WeAct"
+    },
+    {
+      "id": "002.04-01",
+      "name": "USB Logic Analyzer",
+      "category": "test_equipment",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 4
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "channels": 8,
+        "nominal_sample_rate_sps": 24000000
+      }
+    },
+    {
+      "id": "002.05-01",
+      "name": "ULN2003 Stepper Driver Module (grün)",
+      "category": "motor_driver",
+      "quantity": 3,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 5
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "motor": "28BYJ-48",
+        "leds": 4
+      },
+      "notes": "DIP-16-Sockel; Varianten ULN2003APG (Toshiba), ULN2003AN (TI), drittes IC unbestätigt."
+    },
+    {
+      "id": "002.05-02",
+      "name": "ULN2003A Stepper Driver Module (blau)",
+      "category": "motor_driver",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 5
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "inputs": 7,
+        "motor_connector_pins": 5
+      },
+      "part_number": "ULN2003A",
+      "notes": "Blaues Modul laut Foto; vier Status-LEDs."
+    },
+    {
+      "id": "002.06-01",
+      "name": "Dual H-Bridge Driver",
+      "category": "motor_driver",
+      "quantity": 3,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 6
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "package": "DIP-16"
+      },
+      "part_number": "L293D",
+      "notes": "Foto: 1 TI L293DNE, 1 HLF L293D, 1 ST L293D; keine Funktion geprüft."
+    },
+    {
+      "id": "002.07-01",
+      "name": "Mini Breadboard",
+      "category": "accessory",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 7
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "tie_points": 170
+      }
+    },
+    {
+      "id": "002.08-01",
+      "name": "Arduino UNO Prototype Shield",
+      "category": "accessory",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 8
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {}
+    },
+    {
+      "id": "002.09-01",
+      "name": "Passiver Buzzer",
+      "category": "actuator",
+      "quantity": 3,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 9
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "notes": "Einteilung aus früherer Antwort; elektrische Prüfung nicht dokumentiert."
+    },
+    {
+      "id": "002.09-02",
+      "name": "Aktiver Buzzer",
+      "category": "actuator",
+      "quantity": 6,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 9
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "notes": "Einteilung aus früherer Antwort; elektrische Prüfung nicht dokumentiert."
+    },
+    {
+      "id": "002.09-03",
+      "name": "Großer Buzzer, Typ unbekannt",
+      "category": "actuator",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 9
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {}
+    },
+    {
+      "id": "002.10-01",
+      "name": "Digital Temperature/Humidity Sensor",
+      "category": "sensor",
+      "quantity": 3,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 10
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "part_number": "DHT11",
+      "notes": "Typ aus Bauform abgeleitet; Aufdruck nicht klar lesbar."
+    },
+    {
+      "id": "002.11-01",
+      "name": "Micro Servo",
+      "category": "actuator",
+      "quantity": 2,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 11
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "nominal_mass_g": 9
+      },
+      "part_number": "SG90",
+      "notes": "Ein Exemplar mit Tower Pro-Aufdruck; Servohörner und Schrauben vorhanden."
+    },
+    {
+      "id": "002.11-02",
+      "name": "Schwarzer Servo",
+      "category": "actuator",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 11
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "supply_V": 5,
+        "pinout": {
+          "1": "GND",
+          "2": "Signal",
+          "3": "5 V"
+        }
+      },
+      "notes": "Pinbelegung laut Gehäuseaufdruck; Modell unbekannt."
+    },
+    {
+      "id": "002.12-01",
+      "name": "IR Phototransistor",
+      "category": "sensor",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 12
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "part_number": "YG1006",
+      "notes": "Typ vermutet; Widerstand steigt bei weniger Licht; Diodentest OL in beiden Richtungen."
+    },
+    {
+      "id": "002.13-01",
+      "name": "IR-Fernbedienung 20 Tasten",
+      "category": "input",
+      "quantity": 2,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 13
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {}
+    },
+    {
+      "id": "002.13-02",
+      "name": "IR-Fernbedienung 21 Tasten",
+      "category": "input",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 13
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {}
+    },
+    {
+      "id": "002.13-03",
+      "name": "IR-Fernbedienung 18 Tasten",
+      "category": "input",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 13
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {}
+    },
+    {
+      "id": "002.14-01",
+      "name": "Weiße LED, transparent",
+      "category": "display",
+      "quantity": 13,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 14
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "measured_forward_voltage_V": 2.6,
+        "test_series_resistor_ohm": 1000,
+        "test_supply_V": 3.3
+      },
+      "notes": "Messung an einer LED; nicht IR."
+    },
+    {
+      "id": "002.15-01",
+      "name": "8-bit Shift Register ohne Output Latch",
+      "category": "logic",
+      "quantity": 25,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 15
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "package": "DIP-14"
+      },
+      "part_number": "SN74HC164N"
+    },
+    {
+      "id": "002.16-01",
+      "name": "Photoresistor (LDR)",
+      "category": "sensor",
+      "quantity": 13,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 16
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {}
+    },
+    {
+      "id": "002.17-01",
+      "name": "RGB LED diffus",
+      "category": "display",
+      "quantity": 4,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 17
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "notes": "Common anode/cathode unbekannt."
+    },
+    {
+      "id": "002.17-02",
+      "name": "RGB LED transparent",
+      "category": "display",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 17
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "notes": "Common anode/cathode unbekannt."
+    },
+    {
+      "id": "002.17-03",
+      "name": "RGB LED Modul",
+      "category": "display",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 17
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "notes": "Vermutlich KY-016; Pinout ungeprüft."
+    },
+    {
+      "id": "002.18-01",
+      "name": "Unipolar Stepper Motor",
+      "category": "actuator",
+      "quantity": 4,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 18
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "supply_V": 5,
+        "wires": 5
+      },
+      "part_number": "28BYJ-48"
+    },
+    {
+      "id": "002.19-01",
+      "name": "IR Receiver",
+      "category": "sensor",
+      "quantity": 4,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 19
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "carrier_frequency_Hz": 38000
+      },
+      "part_number": "VS1838B",
+      "notes": "Zwei Aufdrucke verifiziert, zwei baugleiche angenommen."
+    },
+    {
+      "id": "002.20-01",
+      "name": "Tactile Switch klein, kurzer Stößel",
+      "category": "input",
+      "quantity": 16,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 20
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "contact_type": "NO"
+      }
+    },
+    {
+      "id": "002.20-02",
+      "name": "Tactile Switch klein, langer Stößel",
+      "category": "input",
+      "quantity": 4,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 20
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "contact_type": "NO"
+      }
+    },
+    {
+      "id": "002.20-03",
+      "name": "Tactile Switch groß, schwarz",
+      "category": "input",
+      "quantity": 4,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 20
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "contact_type": "NO"
+      }
+    },
+    {
+      "id": "002.20-04",
+      "name": "Taster mit quadratischer Wechselkappe",
+      "category": "input",
+      "quantity": 11,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 20
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "contact_type": "NO"
+      }
+    },
+    {
+      "id": "002.20-05",
+      "name": "Taster mit runder Wechselkappe",
+      "category": "input",
+      "quantity": 7,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 20
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "contact_type": "NO"
+      }
+    },
+    {
+      "id": "002.20-06",
+      "name": "Metall-Einbautaster mit Gewinde",
+      "category": "input",
+      "quantity": 6,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 20
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "contact_type": "NO"
+      }
+    },
+    {
+      "id": "002.20-07",
+      "name": "Lose Tastenkappen",
+      "category": "accessory",
+      "quantity": 9,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 20
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {}
+    },
+    {
+      "id": "002.21-01",
+      "name": "Bipolartransistor",
+      "category": "transistor",
+      "quantity": 5,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 21
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "type": "NPN",
+        "package": "TO-92"
+      },
+      "part_number": "BC547B"
+    },
+    {
+      "id": "002.21-02",
+      "name": "Bipolartransistor",
+      "category": "transistor",
+      "quantity": 4,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 21
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "type": "NPN",
+        "package": "TO-92"
+      },
+      "part_number": "S8050"
+    },
+    {
+      "id": "002.21-03",
+      "name": "Bipolartransistor",
+      "category": "transistor",
+      "quantity": 4,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 21
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "type": "PNP",
+        "package": "TO-92"
+      },
+      "part_number": "S8550"
+    },
+    {
+      "id": "002.21-04",
+      "name": "Bipolartransistor",
+      "category": "transistor",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 21
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "type": "NPN Darlington",
+        "package": "TO-220"
+      },
+      "part_number": "TIP120"
+    },
+    {
+      "id": "002.22-01",
+      "name": "Analog Temperature Sensor",
+      "category": "sensor",
+      "quantity": 2,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 22
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "part_number": "TMP36",
+      "manufacturer": "Analog Devices",
+      "notes": "Aufdrucke TMP36G und TMP36GZ."
+    },
+    {
+      "id": "002.23-01",
+      "name": "DC-Motor mit glatter Welle",
+      "category": "actuator",
+      "quantity": 2,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 23
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "manufacturer": "Freenove",
+      "notes": "Vermutlich Bauform 130; Nennspannung unbekannt."
+    },
+    {
+      "id": "002.23-02",
+      "name": "DC-Motor mit Messingritzel",
+      "category": "actuator",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 23
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {}
+    },
+    {
+      "id": "002.24-01",
+      "name": "N-channel MOSFET",
+      "category": "transistor",
+      "quantity": 2,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 24
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "package": "TO-220",
+        "logic_level": false
+      },
+      "part_number": "IRF520"
+    },
+    {
+      "id": "002.25-01",
+      "name": "Phototransistor Optocoupler",
+      "category": "optoelectronics",
+      "quantity": 2,
+      "location": {
+        "site": "privat",
+        "crate": 2,
+        "box": 25
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "package": "DIP-6"
+      },
+      "part_number": "LTV4N35"
+    },
+    {
+      "id": "003.01-01",
+      "name": "Mini-Schiebeschalter",
+      "category": "input",
+      "quantity": 4,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 1
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "notes": "3 Anschlüsse; Kontaktkonfiguration noch nicht geprüft."
+    },
+    {
+      "id": "003.01-02",
+      "name": "Einbauschalter",
+      "category": "input",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 1
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "notes": "Kontaktkonfiguration und elektrische Daten ungeprüft."
+    },
+    {
+      "id": "003.02-01",
+      "name": "NTC Thermistor",
+      "category": "sensor",
+      "quantity": 2,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 2
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "measured_resistance_ohm_approx": 10000,
+        "measurement_temperature": "room temperature"
+      },
+      "notes": "Nennwert R25 und B-Wert unbestätigt."
+    },
+    {
+      "id": "003.02-02",
+      "name": "NTC Breakout",
+      "category": "sensor",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 2
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "measured_resistance_ohm_approx": 100000,
+        "measurement_temperature": "room temperature"
+      },
+      "notes": "Messung am Modul, zusätzliche Beschaltung vorhanden; kein gesicherter R25-Wert."
+    },
+    {
+      "id": "003.03-01",
+      "name": "RFID Reader",
+      "category": "communication",
+      "quantity": 3,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 3
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "supply_V": 3.3,
+        "interface": "SPI",
+        "frequency_Hz": 13560000
+      },
+      "part_number": "RFID-RC522 / HW-126",
+      "notes": "IC-Markierung unlesbar, Modulaufdruck eindeutig."
+    },
+    {
+      "id": "003.03-02",
+      "name": "RFID Schlüsselanhänger",
+      "category": "accessory",
+      "quantity": 3,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 3
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "notes": "Transpondertyp nicht geprüft."
+    },
+    {
+      "id": "003.03-03",
+      "name": "RFID Karte",
+      "category": "accessory",
+      "quantity": 3,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 3
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "notes": "Transpondertyp nicht geprüft."
+    },
+    {
+      "id": "003.04-01",
+      "name": "Vibration Switch",
+      "category": "sensor",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 4
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "part_number": "SW-18020P"
+    },
+    {
+      "id": "003.04-02",
+      "name": "Zylindrischer Vibrations-/Neigungsschalter",
+      "category": "sensor",
+      "quantity": 5,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 4
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "notes": "Typ und Funktion unbestätigt."
+    },
+    {
+      "id": "003.04-03",
+      "name": "Rechteckiger Vibrations-/Neigungsschalter",
+      "category": "sensor",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 4
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "notes": "Typ und Funktion unbestätigt."
+    },
+    {
+      "id": "003.05-01",
+      "name": "16-bit ADC + PGA Breakout",
+      "category": "analog",
+      "quantity": 3,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 5
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "interface": "I2C",
+        "bits": 16,
+        "analog_inputs": 4
+      },
+      "part_number": "ADS1115"
+    },
+    {
+      "id": "003.06-01",
+      "name": "Analog Joystick Module",
+      "category": "input",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 6
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "axes": 2,
+        "button": true,
+        "pins": [
+          "GND",
+          "+5V",
+          "VRX",
+          "VRY",
+          "SW"
+        ]
+      }
+    },
+    {
+      "id": "003.07-01",
+      "name": "Ultrasonic Distance Sensor",
+      "category": "sensor",
+      "quantity": 4,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 7
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "pins": [
+          "VCC",
+          "Trig",
+          "Echo",
+          "GND"
+        ]
+      },
+      "part_number": "HC-SR04"
+    },
+    {
+      "id": "003.08-01",
+      "name": "1.8-inch SPI TFT Display (rot)",
+      "category": "display",
+      "quantity": 5,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 8
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "resolution": [
+          128,
+          160
+        ],
+        "interface": "SPI",
+        "sd_slot": true
+      },
+      "part_number": "1.8 TFT SPI V1.2",
+      "notes": "Controller nicht verifiziert."
+    },
+    {
+      "id": "003.08-02",
+      "name": "1.8-inch SPI TFT Display (blau)",
+      "category": "display",
+      "quantity": 2,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 8
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "resolution": [
+          128,
+          160
+        ],
+        "interface": "SPI",
+        "sd_slot": true
+      },
+      "part_number": "KMR-1.8 SPI",
+      "notes": "Controller nicht verifiziert."
+    },
+    {
+      "id": "003.09-01",
+      "name": "Resistor Network",
+      "category": "passive",
+      "quantity": 17,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 9
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "resistance_ohm": 220,
+        "elements": 8,
+        "topology": "isolated",
+        "tolerance_percent": 2,
+        "package": "DIP-16"
+      },
+      "part_number": "4116R-1-221",
+      "manufacturer": "Bourns",
+      "sources": [
+        "https://www.digikey.com/en/products/detail/bourns-inc/4116R-1-221/158401"
+      ]
+    },
+    {
+      "id": "003.10-01",
+      "name": "Aluminium-Elektrolytkondensator, groß",
+      "category": "capacitor",
+      "quantity": 3,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 10
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "polarized": true
+      },
+      "notes": "Kapazität und Spannung nicht zuverlässig ablesbar."
+    },
+    {
+      "id": "003.10-02",
+      "name": "Aluminium-Elektrolytkondensator, klein",
+      "category": "capacitor",
+      "quantity": 4,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 10
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "polarized": true
+      },
+      "notes": "Kapazität und Spannung nicht zuverlässig ablesbar."
+    },
+    {
+      "id": "003.11-01",
+      "name": "Folienkondensator",
+      "category": "capacitor",
+      "quantity": 5,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 11
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "capacitance_F": 1e-07,
+        "rated_voltage_V": 63,
+        "tolerance_percent": 5
+      },
+      "notes": "Aufdruck µ1J63; genauer Folientyp nicht verifiziert."
+    },
+    {
+      "id": "003.12-01",
+      "name": "Keramik-Scheibenkondensator 101",
+      "category": "capacitor",
+      "quantity": 5,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 12
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "capacitance_F": 1e-10
+      }
+    },
+    {
+      "id": "003.12-02",
+      "name": "Keramik-Scheibenkondensator 104",
+      "category": "capacitor",
+      "quantity": 4,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 12
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "capacitance_F": 1e-07
+      }
+    },
+    {
+      "id": "003.12-03",
+      "name": "Keramikkondensator 105",
+      "category": "capacitor",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 12
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "capacitance_F": 1e-06
+      },
+      "notes": "Gelb; MLCC wahrscheinlich."
+    },
+    {
+      "id": "003.13-01",
+      "name": "9-V-Batterieclip auf Dupont Male",
+      "category": "power",
+      "quantity": 2,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 13
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "notes": "Paar für symmetrische ±9 V LM358-Versorgung vorgesehen."
+    },
+    {
+      "id": "003.13-02",
+      "name": "9-V-Batterieclip auf DC-Hohlstecker",
+      "category": "power",
+      "quantity": 3,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 13
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {}
+    },
+    {
+      "id": "003.13-03",
+      "name": "9-V-Batterieclip mit offenen Kabelenden",
+      "category": "power",
+      "quantity": 3,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 13
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {}
+    },
+    {
+      "id": "003.13-04",
+      "name": "DC-Hohlstecker mit offenen Kabelenden",
+      "category": "power",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 13
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {}
+    },
+    {
+      "id": "003.13-05",
+      "name": "Batteriehalter für zwei Zellen",
+      "category": "power",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 13
+      },
+      "record_status": "reconstructed",
+      "functional_test": "not_documented",
+      "specifications": {}
+    },
+    {
+      "id": "003.14-01",
+      "name": "Gravity I2C OLED-2864 Display V1.1",
+      "category": "display",
+      "quantity": 10,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 14
+      },
+      "record_status": "documented",
+      "functional_test": "not_documented",
+      "specifications": {
+        "controller": "SSD1306",
+        "resolution": [
+          128,
+          64
+        ],
+        "diagonal_in": 0.96,
+        "supply_V_range": [
+          3.3,
+          5
+        ],
+        "interface": "I2C",
+        "color": "blue",
+        "pins": [
+          "VCC",
+          "GND",
+          "SCL",
+          "SDA"
+        ],
+        "framebuffer_bytes": 1024
+      },
+      "part_number": "DFR0486",
+      "manufacturer": "DFRobot",
+      "notes": "I2C-Adresse und Funktion ungeprüft.",
+      "sources": [
+        "https://wiki.dfrobot.com/dfr0486/"
+      ]
+    },
+    {
+      "id": "003.15-01",
+      "name": "Dual CMOS Comparator",
+      "category": "analog",
+      "quantity": 40,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 15
+      },
+      "record_status": "documented",
+      "functional_test": "not_documented",
+      "specifications": {
+        "package": "PDIP-8",
+        "supply_V_range": [
+          1.6,
+          5.5
+        ],
+        "absolute_max_supply_V": 7,
+        "esd_HBM_V": 4000,
+        "rail_to_rail_input": true,
+        "rail_to_rail_output": true
+      },
+      "part_number": "MCP6542-E/P",
+      "manufacturer": "Microchip",
+      "notes": "Kein Op-Amp, keinesfalls ±9 V; ESD-gerechte Lagerung.",
+      "sources": [
+        "https://www.microchip.com/en-us/product/mcp6542"
+      ]
+    },
+    {
+      "id": "003.16-01",
+      "name": "Precision Shunt Voltage Reference",
+      "category": "analog",
+      "quantity": 40,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 16
+      },
+      "record_status": "documented",
+      "functional_test": "not_documented",
+      "specifications": {
+        "reference_V": 2.5,
+        "initial_accuracy_percent": 0.25,
+        "package": "TO-92",
+        "adjustable_voltage_V_range": [
+          2.5,
+          36
+        ],
+        "cathode_current_mA_range": [
+          1,
+          100
+        ]
+      },
+      "part_number": "TL1431ACZ",
+      "manufacturer": "STMicroelectronics",
+      "notes": "Menge laut TME-Verpackung; Strombegrenzung erforderlich.",
+      "sources": [
+        "https://www.st.com/en/power-management/tl1431.html"
+      ]
+    },
+    {
+      "id": "003.17-01",
+      "name": "MLCC",
+      "category": "capacitor",
+      "quantity": 100,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 17
+      },
+      "record_status": "documented",
+      "functional_test": "not_documented",
+      "specifications": {
+        "capacitance_F": 1e-07,
+        "rated_voltage_V": 50,
+        "dielectric": "X7R",
+        "tolerance_percent": 10,
+        "lead_pitch_mm": 5,
+        "mounting": "THT"
+      },
+      "part_number": "CM-100N-X7R",
+      "manufacturer": "SR Passives",
+      "notes": "Separat von Kondensatorkiste; Menge laut Verpackung."
+    },
+    {
+      "id": "003.18-01",
+      "name": "LED Bargraph",
+      "category": "display",
+      "quantity": 12,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 18
+      },
+      "record_status": "documented",
+      "functional_test": "not_documented",
+      "specifications": {
+        "segments": 10
+      },
+      "notes": "LED-Farbe und genaue Pinbelegung nicht verifiziert."
+    },
+    {
+      "id": "003.18-02",
+      "name": "LED Matrix klein",
+      "category": "display",
+      "quantity": 2,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 18
+      },
+      "record_status": "documented",
+      "functional_test": "not_documented",
+      "specifications": {
+        "rows": 8,
+        "columns": 8
+      },
+      "notes": "LED-Farbe und genaue Pinbelegung nicht verifiziert."
+    },
+    {
+      "id": "003.18-03",
+      "name": "LED Matrix groß",
+      "category": "display",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 18
+      },
+      "record_status": "documented",
+      "functional_test": "not_documented",
+      "specifications": {
+        "rows": 8,
+        "columns": 8
+      },
+      "notes": "LED-Farbe und genaue Pinbelegung nicht verifiziert."
+    },
+    {
+      "id": "003.18-04",
+      "name": "LED Matrix Module",
+      "category": "display",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 18
+      },
+      "record_status": "documented",
+      "functional_test": "not_documented",
+      "specifications": {
+        "rows": 8,
+        "columns": 8,
+        "controller_candidate": "MAX7219",
+        "pins": [
+          "VCC",
+          "GND",
+          "DIN",
+          "CS",
+          "CLK"
+        ]
+      },
+      "notes": "LED-Farbe und genaue Pinbelegung nicht verifiziert."
+    },
+    {
+      "id": "003.18-05",
+      "name": "7-Segment-Anzeige einstellig",
+      "category": "display",
+      "quantity": 3,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 18
+      },
+      "record_status": "documented",
+      "functional_test": "not_documented",
+      "specifications": {
+        "digits": 1
+      },
+      "notes": "LED-Farbe und genaue Pinbelegung nicht verifiziert."
+    },
+    {
+      "id": "003.18-06",
+      "name": "7-Segment-Anzeige vierstellig",
+      "category": "display",
+      "quantity": 3,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 18
+      },
+      "record_status": "documented",
+      "functional_test": "not_documented",
+      "specifications": {
+        "digits": 4
+      },
+      "notes": "LED-Farbe und genaue Pinbelegung nicht verifiziert."
+    },
+    {
+      "id": "003.19-01",
+      "name": "PCB-Relais",
+      "category": "relay",
+      "quantity": 2,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 19
+      },
+      "record_status": "documented",
+      "functional_test": "not_documented",
+      "specifications": {
+        "coil_V": 5,
+        "coil_resistance_ohm": 125,
+        "coil_current_mA": 40,
+        "contact_type": "SPDT",
+        "resistive_contact_ratings": [
+          {
+            "V_AC": 250,
+            "A": 3
+          },
+          {
+            "V_DC": 30,
+            "A": 3
+          }
+        ]
+      },
+      "part_number": "HK4100F-DC5V-SHG",
+      "manufacturer": "HUI KE",
+      "notes": "Suffix etwas unscharf. Unterricht nur Kleinspannung.",
+      "sources": [
+        "https://jlcpcb.com/partdetail/HK4100F-DC5V-SHG/C12072"
+      ]
+    },
+    {
+      "id": "003.19-02",
+      "name": "Single Channel Relay Module",
+      "category": "relay",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 19
+      },
+      "record_status": "documented",
+      "functional_test": "not_documented",
+      "specifications": {
+        "coil_V": 5,
+        "contact_type": "SPDT",
+        "terminals": [
+          "NO",
+          "COM",
+          "NC"
+        ]
+      },
+      "manufacturer": "TONG LING",
+      "notes": "Triggerpolarität und genaue Typnummer nicht verifiziert."
+    },
+    {
+      "id": "003.20-01",
+      "name": "Schwarze axiale Diode",
+      "category": "diode",
+      "quantity": 12,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 20
+      },
+      "record_status": "documented",
+      "functional_test": "not_documented",
+      "specifications": {
+        "package_candidate": "DO-41"
+      },
+      "notes": "Vermutlich 1N400x, Typ unbestätigt."
+    },
+    {
+      "id": "003.20-02",
+      "name": "Axiale Glasdiode",
+      "category": "diode",
+      "quantity": 4,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 20
+      },
+      "record_status": "documented",
+      "functional_test": "not_documented",
+      "specifications": {
+        "package_candidate": "DO-35"
+      },
+      "notes": "Signaldiode oder Zenerdiode, Typ unbestätigt."
+    },
+    {
+      "id": "003.23-01",
+      "name": "Krokodilklemme",
+      "category": "accessory",
+      "quantity": 4,
+      "location": {
+        "site": "privat",
+        "crate": 3,
+        "box": 23
+      },
+      "record_status": "documented",
+      "functional_test": "not_documented",
+      "specifications": {},
+      "notes": "Größe, Farben und Kabel nicht spezifiziert."
+    },
+    {
+      "id": "loose-01",
+      "name": "Bipolar Stepper Motor",
+      "category": "actuator",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": null,
+        "box": null,
+        "description": "Außerhalb der Sortimentsboxen"
+      },
+      "record_status": "documented",
+      "functional_test": "not_documented",
+      "specifications": {
+        "frame_candidate": "NEMA 17",
+        "step_angle_deg": 1.8,
+        "full_steps_per_revolution": 200,
+        "label_current_A": 1.8,
+        "phases": 2,
+        "wire_colors": {
+          "A+": "red",
+          "A-": "blue",
+          "B+": "green",
+          "B-": "black"
+        }
+      },
+      "part_number": "17CS05A-180E",
+      "manufacturer": "Cloudray Motor",
+      "notes": "Phasenstrom wahrscheinlich, Haltemoment und Wicklungsparameter nicht verifiziert; zu groß für Box."
+    }
+  ],
+  "assortments": [
+    {
+      "id": "kit-001",
+      "name": "Kondensatorkiste",
+      "manufacturer": "AUKENIEN",
+      "part_number": "AKN-CCK",
+      "location": {
+        "site": "privat",
+        "crate": null,
+        "box": null,
+        "description": "Eigenständige Kondensatorkiste; Nummer 005 vorläufig"
+      },
+      "nominal_quantity": 600,
+      "quantity_verified": false,
+      "specifications": {
+        "technology": "MLCC (Händlerangabe)",
+        "rated_voltage_V": 50,
+        "tolerance_percent": 10,
+        "lead_pitch_mm": 5.08,
+        "mounting": "THT",
+        "polarized": false
+      },
+      "variants": [
+        {
+          "capacitance_pF": 10,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 20,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 30,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 47,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 56,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 68,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 100,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 220,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 330,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 470,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 560,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 680,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 1000,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 2200,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 3300,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 4700,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 5600,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 6800,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 10000,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 22000,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 33000,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 47000,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 68000,
+          "nominal_quantity": 25
+        },
+        {
+          "capacitance_pF": 100000,
+          "nominal_quantity": 25
+        }
+      ],
+      "notes": "Originalsortierung erhalten. Modell/elektrische Angaben aus Händlerrecherche, kein Herstellerdatenblatt. Dielektrikum, Temperaturkennlinie, DC-Bias und tatsächliche Stückzahlen unbekannt. Die 100 neuen X7R-Kondensatoren befinden sich separat in 003.17.",
+      "sources": [
+        "https://www.amazon.de/dp/B09NLZBC7R",
+        "https://www.u-buy.ch/en/product/4QVWZFV74-aukenien-24-values-600pcs-ceramic-capacitor-assortment-kit-uf-nf-multilayer-monolithic-assorted-capacitors-from-10pf-to-100nf",
+        "https://www.ubuy.tl/en/productde/IEA6B18D8-aukenien-24-value-600-piece-ceramic-capacitor-set-capacitors-assortment-from-10pf-to-100nf-ceramic-capacitor-kit"
+      ]
+    }
+  ]
+}
