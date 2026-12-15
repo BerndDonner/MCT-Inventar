@@ -27,7 +27,8 @@
       "Nachprüfung anhand PDF MCT Hardwarebewertung (58 Seiten) und vorhandener Originalfotos: 001.09 enthält drei Module statt eines; zwei fehlende Module ergänzt. Stücksumme nicht auf früher berichtete 627 normiert.",
       "Kabel in 001.03, 001.07, 001.10 und 001.14 präzisiert. Weitere Kennzeichnungen und dokumentierte Teilprüfungen ergänzt.",
       "PDF-Druck enthält zahlreiche leere Antwort- und Fotoplatzhalter. Originalfotos waren teilweise separat verfügbar. Ungeklärte Typen, nicht einzeln geprüfte Mengen und nicht erfasste Bestände bleiben offen. Keine vollständige physische oder elektrische Prüfung.",
-      "Nachtrag 15.12.2026: 001.01-01 erneut gezählt, 28 statt 27. Frühere technische Detailbeschreibungen wieder aufgenommen; Buzzer-Typzuordnung ausdrücklich unbestätigt."
+      "Nachtrag 15.12.2026: 001.01-01 erneut gezählt, 28 statt 27. Frühere technische Detailbeschreibungen wieder aufgenommen; Buzzer-Typzuordnung ausdrücklich unbestätigt.",
+      "Nachtrag 15.12.2026: Wiedergefundener Originalchat klärt die frühere AMG8833-Identifikation in 001.08 anhand der berichteten Chipbeschriftung P / 33 / 228193; zweites Exemplar als baugleich angenommen, Originalität unbestätigt."
     ],
     "audit_date": "2026-12-15",
     "audited_entry_count": 111,
@@ -247,10 +248,26 @@
         "array": [
           8,
           8
-        ]
+        ],
+        "series": "Grid-EYE",
+        "variant": "High Performance",
+        "gain": "High Gain",
+        "chip_marking_reported": [
+          "P",
+          "33",
+          "228193"
+        ],
+        "procurement_region_reported": "Fernost",
+        "authenticity_verified": false,
+        "second_unit_assumed_identical": true
       },
       "part_number": "AMG8833",
-      "notes": "PCB trägt AMG8831 und AMG8833; AMG8833 ist bisherige Identifikation, genaue Variante am Chip nicht abschließend bestätigt. 2 Stück laut Nutzer."
+      "notes": "PCB trägt AMG8831 und AMG8833. Laut wiedergefundenem Chatabschnitt wurde beim ersten Exemplar auf der Nahaufnahme die Sensorbeschriftung P / 33 / 228193 (letzteres damals als Chargennummer interpretiert) gelesen und als AMG8833 identifiziert. Die ursprüngliche Nahaufnahme und die Zuordnung der Gehäusemarkierung wurden beim Nachtrag nicht erneut geprüft. Zweites Exemplar als baugleich angenommen. Beschaffung aus Fernost laut Nutzer, Originalität nicht unabhängig geprüft. Panasonic bestätigt die High-Performance-/High-Gain-Variante des AMG8833. Keine Funktionsprüfung dokumentiert.",
+      "manufacturer": "Panasonic",
+      "sources": [
+        "https://industrial.panasonic.com/ww/products/pt/grid-eye/models/AMG8833",
+        "https://na.industrial.panasonic.com/products/sensors/sensors-automotive-industrial-applications/lineup/grid-eye-infrared-array-sensor/series/70496"
+      ]
     },
     {
       "id": "001.09-01",
