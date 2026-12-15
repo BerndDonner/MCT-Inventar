@@ -26,18 +26,20 @@
       "Weitere Kabel, LEDs und Schulbestand noch nicht erfasst.",
       "Nachprüfung anhand PDF MCT Hardwarebewertung (58 Seiten) und vorhandener Originalfotos: 001.09 enthält drei Module statt eines; zwei fehlende Module ergänzt. Stücksumme nicht auf früher berichtete 627 normiert.",
       "Kabel in 001.03, 001.07, 001.10 und 001.14 präzisiert. Weitere Kennzeichnungen und dokumentierte Teilprüfungen ergänzt.",
-      "PDF-Druck enthält zahlreiche leere Antwort- und Fotoplatzhalter. Originalfotos waren teilweise separat verfügbar. Ungeklärte Typen, nicht einzeln geprüfte Mengen und nicht erfasste Bestände bleiben offen. Keine vollständige physische oder elektrische Prüfung."
+      "PDF-Druck enthält zahlreiche leere Antwort- und Fotoplatzhalter. Originalfotos waren teilweise separat verfügbar. Ungeklärte Typen, nicht einzeln geprüfte Mengen und nicht erfasste Bestände bleiben offen. Keine vollständige physische oder elektrische Prüfung.",
+      "Nachtrag 15.12.2026: 001.01-01 erneut gezählt, 28 statt 27. Frühere technische Detailbeschreibungen wieder aufgenommen; Buzzer-Typzuordnung ausdrücklich unbestätigt."
     ],
     "audit_date": "2026-12-15",
     "audited_entry_count": 111,
-    "audited_individual_quantity": 629
+    "audited_individual_quantity": 629,
+    "current_individual_quantity": 630
   },
   "items": [
     {
       "id": "001.01-01",
       "name": "8-bit Shift Register",
       "category": "logic",
-      "quantity": 27,
+      "quantity": 28,
       "location": {
         "site": "privat",
         "crate": 1,
@@ -51,7 +53,7 @@
         "package": "DIP-16"
       },
       "part_number": "SN74HC595N",
-      "notes": "BOJACK-Verpackungsaufdruck SN74HC595N; 27 Stück vom Nutzer gezählt, nicht Packungsmenge 25."
+      "notes": "BOJACK-Verpackungsaufdruck SN74HC595N; 28 Stück nach erneuter Nutzerzählung am 15.12.2026 (vorher 27; Packungsmenge 25)."
     },
     {
       "id": "001.02-01",
@@ -119,8 +121,18 @@
       },
       "record_status": "reconstructed",
       "functional_test": "not_documented",
-      "specifications": {},
-      "part_number": "AD584-M"
+      "specifications": {
+        "selectable_output_V_reported": [
+          2.5,
+          5,
+          7.5,
+          10
+        ],
+        "output_connector_reported": "4 mm banana",
+        "usb_connector_reported": "Micro-USB"
+      },
+      "part_number": "AD584-M",
+      "notes": "Aus ursprünglicher Bauteilbeschreibung rekonstruiert; Ausgangsspannungen und Kalibrierung nicht gemessen."
     },
     {
       "id": "001.05-01",
@@ -153,10 +165,21 @@
       "record_status": "reviewed",
       "functional_test": "not_documented",
       "specifications": {
-        "heatsink": true
+        "heatsink": true,
+        "motor_supply_V_range_IC": [
+          8.2,
+          45
+        ],
+        "maximum_microstep_divisor": 32,
+        "control_interface": "STEP/DIR",
+        "adjustable_current_limit": true,
+        "logic_compatibility_V": [
+          3.3,
+          5
+        ]
       },
       "part_number": "DRV8825",
-      "notes": "Erst 4 Stück (davon 1 ohne Kühlkörper), anschließend 1 mit Kühlkörper; insgesamt 4 mit und 1 ohne."
+      "notes": "Erst 4 Stück (davon 1 ohne Kühlkörper), anschließend 1 mit Kühlkörper; insgesamt 4 mit und 1 ohne. IC-Spezifikationen aus früherer Beschreibung; tatsächliche Modulgrenzen und Kühlung beachten, nicht elektrisch geprüft."
     },
     {
       "id": "001.06-02",
@@ -171,10 +194,21 @@
       "record_status": "reviewed",
       "functional_test": "not_documented",
       "specifications": {
-        "heatsink": false
+        "heatsink": false,
+        "motor_supply_V_range_IC": [
+          8.2,
+          45
+        ],
+        "maximum_microstep_divisor": 32,
+        "control_interface": "STEP/DIR",
+        "adjustable_current_limit": true,
+        "logic_compatibility_V": [
+          3.3,
+          5
+        ]
       },
       "part_number": "DRV8825",
-      "notes": "DRV8825-Aufdruck auf Foto eindeutig."
+      "notes": "DRV8825-Aufdruck auf Foto eindeutig. IC-Spezifikationen aus früherer Beschreibung; tatsächliche Modulgrenzen und Kühlung beachten, nicht elektrisch geprüft."
     },
     {
       "id": "001.07-01",
@@ -320,10 +354,18 @@
       },
       "record_status": "reconstructed",
       "functional_test": "not_documented",
-      "specifications": {},
+      "specifications": {
+        "core": "Arm Cortex-M33",
+        "max_clock_Hz": 200000000,
+        "sram_KB": 40,
+        "flash_KB_max_family": 256
+      },
       "part_number": "FPB-RA6E2 V2",
       "manufacturer": "Renesas",
-      "notes": "Typ aus detailliertem Zwischenstand; spätere generische Zusammenfassung nannte STM32/ESP32."
+      "notes": "Typ aus detailliertem Zwischenstand; spätere generische Zusammenfassung nannte STM32/ESP32. Familienangaben laut Renesas; konkrete Flash-Variante des Boards nicht erneut geprüft.",
+      "sources": [
+        "https://www.renesas.com/en/products/ra6e2"
+      ]
     },
     {
       "id": "001.11-02",
@@ -494,8 +536,20 @@
       },
       "record_status": "reconstructed",
       "functional_test": "not_documented",
-      "specifications": {},
-      "part_number": "MB102"
+      "specifications": {
+        "output_V_options": [
+          3.3,
+          5
+        ],
+        "supply_rails": 2,
+        "input_V_range_reported": [
+          6.5,
+          12
+        ],
+        "regulator_candidate": "AMS1117"
+      },
+      "part_number": "MB102",
+      "notes": "Typische Modulbeschreibung aus früherer Antwort; konkreter Regler und Eingangsgrenzen nicht am Exemplar überprüft."
     },
     {
       "id": "002.02-01",
@@ -648,7 +702,7 @@
     },
     {
       "id": "002.09-01",
-      "name": "Passiver Buzzer",
+      "name": "Buzzer (vermutlich passiv)",
       "category": "actuator",
       "quantity": 3,
       "location": {
@@ -658,12 +712,14 @@
       },
       "record_status": "reconstructed",
       "functional_test": "not_documented",
-      "specifications": {},
-      "notes": "Einteilung aus früherer Antwort; elektrische Prüfung nicht dokumentiert."
+      "specifications": {
+        "buzzer_type_candidate": "passiv"
+      },
+      "notes": "Einteilung aus früherer Antwort; elektrische Prüfung nicht dokumentiert. Nutzer bestätigt, dass die Zuordnung aktiv/passiv nie abschließend geklärt wurde."
     },
     {
       "id": "002.09-02",
-      "name": "Aktiver Buzzer",
+      "name": "Buzzer (vermutlich aktiv)",
       "category": "actuator",
       "quantity": 6,
       "location": {
@@ -673,8 +729,10 @@
       },
       "record_status": "reconstructed",
       "functional_test": "not_documented",
-      "specifications": {},
-      "notes": "Einteilung aus früherer Antwort; elektrische Prüfung nicht dokumentiert."
+      "specifications": {
+        "buzzer_type_candidate": "aktiv"
+      },
+      "notes": "Einteilung aus früherer Antwort; elektrische Prüfung nicht dokumentiert. Nutzer bestätigt, dass die Zuordnung aktiv/passiv nie abschließend geklärt wurde."
     },
     {
       "id": "002.09-03",
@@ -702,9 +760,20 @@
       },
       "record_status": "reconstructed",
       "functional_test": "not_documented",
-      "specifications": {},
+      "specifications": {
+        "temperature_C_range_reported": [
+          0,
+          50
+        ],
+        "temperature_accuracy_C_reported": 2,
+        "humidity_percent_RH_range_reported": [
+          20,
+          90
+        ],
+        "humidity_accuracy_percent_RH_reported": 5
+      },
       "part_number": "DHT11",
-      "notes": "Typ aus Bauform abgeleitet; Aufdruck nicht klar lesbar."
+      "notes": "Typ aus Bauform abgeleitet; Aufdruck nicht klar lesbar. Typische DHT11-Angaben aus früherer Antwort; keine Messung und konkrete Variante nicht bestätigt."
     },
     {
       "id": "002.11-01",
@@ -1156,9 +1225,11 @@
       },
       "record_status": "reconstructed",
       "functional_test": "not_documented",
-      "specifications": {},
+      "specifications": {
+        "pcb_marking": "FREENOVE"
+      },
       "manufacturer": "Freenove",
-      "notes": "Vermutlich Bauform 130; Nennspannung unbekannt."
+      "notes": "Vermutlich Bauform 130; Nennspannung unbekannt. FREENOVE auf Anschlussplatinen beider Motoren sichtbar."
     },
     {
       "id": "002.23-02",
@@ -1453,10 +1524,11 @@
           160
         ],
         "interface": "SPI",
-        "sd_slot": true
+        "sd_slot": true,
+        "controller_candidate": "ST7735 / ST7735S"
       },
       "part_number": "1.8 TFT SPI V1.2",
-      "notes": "Controller nicht verifiziert."
+      "notes": "Controller nicht verifiziert. Controller-Kandidat aus früherer Beschreibung, nicht verifiziert."
     },
     {
       "id": "003.08-02",
@@ -1476,10 +1548,11 @@
           160
         ],
         "interface": "SPI",
-        "sd_slot": true
+        "sd_slot": true,
+        "controller_candidate": "ST7735 / ST7735S"
       },
       "part_number": "KMR-1.8 SPI",
-      "notes": "Controller nicht verifiziert."
+      "notes": "Controller nicht verifiziert. Controller-Kandidat aus früherer Beschreibung, nicht verifiziert."
     },
     {
       "id": "003.09-01",
@@ -1776,13 +1849,19 @@
         "cathode_current_mA_range": [
           1,
           100
-        ]
+        ],
+        "operating_temperature_C_range": [
+          -20,
+          70
+        ],
+        "supplier": "TME"
       },
       "part_number": "TL1431ACZ",
       "manufacturer": "STMicroelectronics",
       "notes": "Menge laut TME-Verpackung; Strombegrenzung erforderlich.",
       "sources": [
-        "https://www.st.com/en/power-management/tl1431.html"
+        "https://www.st.com/en/power-management/tl1431.html",
+        "https://www.st.com/resource/en/datasheet/tl1431.pdf"
       ]
     },
     {
@@ -1948,11 +2027,12 @@
             "V_DC": 30,
             "A": 3
           }
-        ]
+        ],
+        "coil_power_mW": 200
       },
       "part_number": "HK4100F-DC5V-SHG",
       "manufacturer": "HUI KE",
-      "notes": "Suffix etwas unscharf. Unterricht nur Kleinspannung.",
+      "notes": "Suffix etwas unscharf. Unterricht nur Kleinspannung. Aus Nennspannung und Spulenwiderstand berechnet; nicht gemessen.",
       "sources": [
         "https://jlcpcb.com/partdetail/HK4100F-DC5V-SHG/C12072"
       ]
@@ -1976,10 +2056,14 @@
           "NO",
           "COM",
           "NC"
+        ],
+        "status_led_colors": [
+          "red",
+          "green"
         ]
       },
       "manufacturer": "TONG LING",
-      "notes": "Triggerpolarität und genaue Typnummer nicht verifiziert."
+      "notes": "Triggerpolarität und genaue Typnummer nicht verifiziert. Auf dem Foto sichtbar; Triggerpolarität weiterhin unbekannt."
     },
     {
       "id": "003.20-01",
