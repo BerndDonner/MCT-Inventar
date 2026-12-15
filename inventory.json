@@ -23,8 +23,14 @@
       "Früherer Zwischenstand vor Kiste 2: 113 Stück; rekonstruierte Kiste 1 vor späteren Zugängen: 108 Stück. Die Differenz von 5 entspricht den bereits erfassten Black Pill in Kiste 2, Box 3; dies ist eine plausible Erklärung, keine gesicherte ursprüngliche Zählweise.",
       "Ende Kiste 2 vor den späteren Zugängen: 292 Stück; nach Kiste 3 Box 12 einschließlich bereits erfasster Box 13: 380 Stück.",
       "Keine erneute physische Bestandsprüfung durchgeführt. Historische technische Angaben sind nicht durchgängig neu verifiziert.",
-      "Weitere Kabel, LEDs und Schulbestand noch nicht erfasst."
-    ]
+      "Weitere Kabel, LEDs und Schulbestand noch nicht erfasst.",
+      "Nachprüfung anhand PDF MCT Hardwarebewertung (58 Seiten) und vorhandener Originalfotos: 001.09 enthält drei Module statt eines; zwei fehlende Module ergänzt. Stücksumme nicht auf früher berichtete 627 normiert.",
+      "Kabel in 001.03, 001.07, 001.10 und 001.14 präzisiert. Weitere Kennzeichnungen und dokumentierte Teilprüfungen ergänzt.",
+      "PDF-Druck enthält zahlreiche leere Antwort- und Fotoplatzhalter. Originalfotos waren teilweise separat verfügbar. Ungeklärte Typen, nicht einzeln geprüfte Mengen und nicht erfasste Bestände bleiben offen. Keine vollständige physische oder elektrische Prüfung."
+    ],
+    "audit_date": "2026-12-15",
+    "audited_entry_count": 111,
+    "audited_individual_quantity": 629
   },
   "items": [
     {
@@ -37,13 +43,15 @@
         "crate": 1,
         "box": 1
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
       "specifications": {
         "interface": "serial in / parallel out",
-        "storage_register": true
+        "storage_register": true,
+        "package": "DIP-16"
       },
-      "part_number": "SN74HC595N"
+      "part_number": "SN74HC595N",
+      "notes": "BOJACK-Verpackungsaufdruck SN74HC595N; 27 Stück vom Nutzer gezählt, nicht Packungsmenge 25."
     },
     {
       "id": "001.02-01",
@@ -55,11 +63,12 @@
         "crate": 1,
         "box": 2
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
       "specifications": {
         "resistance_ohm": 10000
-      }
+      },
+      "notes": "11 Stück nach Nachtrag; Qualität laut Nutzer eher gering. 10 kΩ bestätigt, Kennlinie nicht geprüft."
     },
     {
       "id": "001.02-02",
@@ -71,11 +80,12 @@
         "crate": 1,
         "box": 2
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
       "specifications": {
         "resistance_ohm": 10000
-      }
+      },
+      "notes": "3 weitere Exemplare in derselben Box; 10 kΩ laut Nutzer plausibel, nicht gemessen dokumentiert."
     },
     {
       "id": "001.03-01",
@@ -87,11 +97,15 @@
         "crate": 1,
         "box": 3
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
       "specifications": {
-        "length_cm": 10
-      }
+        "length_cm_approx": 10,
+        "pins": 4,
+        "connector_pitch_mm_approx": 2,
+        "latch": false
+      },
+      "notes": "Kabel für BerryBase-Accelerometer; ca. 2 mm Raster laut Nutzer, Steckerfamilie nicht sicher identifiziert. Foto zeigt zwei weiße 4-polige Stecker."
     },
     {
       "id": "001.04-01",
@@ -118,12 +132,13 @@
         "crate": 1,
         "box": 5
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
       "specifications": {
         "resistance_ohm": 50000,
         "taper": "linear (B marking)"
-      }
+      },
+      "notes": "B50K auf einem Foto lesbar; 9 Stück laut Nutzer."
     },
     {
       "id": "001.06-01",
@@ -135,10 +150,13 @@
         "crate": 1,
         "box": 6
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
-      "specifications": {},
-      "part_number": "DRV8825"
+      "specifications": {
+        "heatsink": true
+      },
+      "part_number": "DRV8825",
+      "notes": "Erst 4 Stück (davon 1 ohne Kühlkörper), anschließend 1 mit Kühlkörper; insgesamt 4 mit und 1 ohne."
     },
     {
       "id": "001.06-02",
@@ -150,14 +168,17 @@
         "crate": 1,
         "box": 6
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
-      "specifications": {},
-      "part_number": "DRV8825"
+      "specifications": {
+        "heatsink": false
+      },
+      "part_number": "DRV8825",
+      "notes": "DRV8825-Aufdruck auf Foto eindeutig."
     },
     {
       "id": "001.07-01",
-      "name": "Adapterkabel",
+      "name": "4-poliges Adapterkabel auf Dupont Female",
       "category": "cable",
       "quantity": 9,
       "location": {
@@ -165,10 +186,16 @@
         "crate": 1,
         "box": 7
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
-      "specifications": {},
-      "notes": "Steckertyp aus Zwischenstand nicht wiederhergestellt."
+      "specifications": {
+        "pins": 4,
+        "length_cm_approx": 20,
+        "connector_pitch_mm_approx": 2,
+        "latch": false,
+        "dupont_gender": "female"
+      },
+      "notes": "Identischer weißer Stecker wie 001.03, ohne Rastnase; 8 + 1 Stück laut Nutzer. Exakte Steckerfamilie nicht verifiziert."
     },
     {
       "id": "001.08-01",
@@ -180,7 +207,7 @@
         "crate": 1,
         "box": 8
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
       "specifications": {
         "array": [
@@ -188,11 +215,12 @@
           8
         ]
       },
-      "part_number": "AMG8833"
+      "part_number": "AMG8833",
+      "notes": "PCB trägt AMG8831 und AMG8833; AMG8833 ist bisherige Identifikation, genaue Variante am Chip nicht abschließend bestätigt. 2 Stück laut Nutzer."
     },
     {
       "id": "001.09-01",
-      "name": "Bluetooth-Modul",
+      "name": "Bluetooth-UART-Modul (HC-05-Bauform)",
       "category": "communication",
       "quantity": 1,
       "location": {
@@ -200,14 +228,70 @@
         "crate": 1,
         "box": 9
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
-      "specifications": {},
-      "part_number": "HC-05"
+      "specifications": {
+        "part_number_candidate": "HC-05",
+        "header_pins": 6
+      },
+      "notes": "Foto zeigt 6-poliges Modul mit PCB-Antenne und Taster; exakte Variante nicht abschließend bestätigt. Eines von drei Modulen in 001.09."
+    },
+    {
+      "id": "001.09-02",
+      "name": "Renesas Bluetooth Low Energy Pmod",
+      "category": "communication",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 9
+      },
+      "record_status": "reviewed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "pcb_marking": "US159-1",
+        "interface_candidate": "UART",
+        "module_candidates": [
+          "DA14531",
+          "DA14535"
+        ]
+      },
+      "part_number": "US159-1",
+      "manufacturer": "Renesas",
+      "notes": "Foto 1000016106.jpg zeigt RENESAS BLUETOOTH US159-1. Beide DA14531- und DA14535-Varianten verwenden diese PCB-Kennung; genaue Funkmodulvariante nicht sicher lesbar. Menge 1 laut PDF S.21–23.",
+      "sources": [
+        "https://www.renesas.com/en/design-resources/boards-kits/us159-da14535evz",
+        "https://www.renesas.com/en/document/mat/us159-da14531evz-evaluation-board-manual"
+      ]
+    },
+    {
+      "id": "001.09-03",
+      "name": "6-Axis Gyroscope and Accelerometer Pmod",
+      "category": "sensor",
+      "quantity": 1,
+      "location": {
+        "site": "privat",
+        "crate": 1,
+        "box": 9
+      },
+      "record_status": "reviewed",
+      "functional_test": "not_documented",
+      "specifications": {
+        "sensor": "ICM-42670-P",
+        "accelerometer_axes": 3,
+        "gyroscope_axes": 3,
+        "interface": "I2C"
+      },
+      "part_number": "QCIOT-ICM42670POCZ",
+      "manufacturer": "Renesas",
+      "notes": "Foto 1000016104.jpg zeigt Renesas-Pmod mit QCIOT-ICM42670POCZ-Aufdruck. Menge 1 laut PDF S.21–23.",
+      "sources": [
+        "https://www.renesas.com/en/design-resources/boards-kits/qciot-icm42670pocz"
+      ]
     },
     {
       "id": "001.10-01",
-      "name": "Grove/Dupont-Adapterkabel",
+      "name": "4-poliges Adapterkabel mit Rastnase auf Dupont Male",
       "category": "cable",
       "quantity": 9,
       "location": {
@@ -215,9 +299,14 @@
         "crate": 1,
         "box": 10
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
-      "specifications": {}
+      "specifications": {
+        "pins": 4,
+        "latch": true,
+        "dupont_gender": "male"
+      },
+      "notes": "9 Stück laut Nutzer; exakte Steckerfamilie, Raster und Länge nicht verifiziert. Frühere Grove-Bezeichnung nicht gesichert."
     },
     {
       "id": "001.11-01",
@@ -294,15 +383,28 @@
         "crate": 1,
         "box": 13
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
-      "specifications": {},
+      "specifications": {
+        "channels": 8,
+        "VA_V_range": [
+          1.2,
+          3.6
+        ],
+        "VB_V_range": [
+          1.7,
+          5.5
+        ],
+        "enable_pin": "OE",
+        "chip_marking": "YF08E"
+      },
       "part_number": "TXS0108E",
-      "manufacturer": "Texas Instruments"
+      "manufacturer": "Texas Instruments",
+      "notes": "Spannungsbereiche laut PCB-Aufdruck; VA ≤ VB beachten."
     },
     {
       "id": "001.14-01",
-      "name": "4-poliges Adapterkabel",
+      "name": "4-poliges Adapterkabel ohne Rastnase auf Dupont Male",
       "category": "cable",
       "quantity": 11,
       "location": {
@@ -310,10 +412,14 @@
         "crate": 1,
         "box": 14
       },
-      "record_status": "documented",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
-      "specifications": {},
-      "notes": "Vermutlich Grove auf Dupont Male ohne Rastnase; 1 + 10 Zugang. Rastermaß und Länge unbekannt."
+      "specifications": {
+        "pins": 4,
+        "latch": false,
+        "dupont_gender": "male"
+      },
+      "notes": "Wie 001.10, aber ohne Rastnase; 1 + 10 Stück laut Nutzer (PDF S.25 und 49). Exakte Steckerfamilie, Raster und Länge nicht verifiziert."
     },
     {
       "id": "001.15-01",
@@ -325,10 +431,11 @@
         "crate": 1,
         "box": 15
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
       "specifications": {},
-      "part_number": "HC-SR501"
+      "part_number": "HC-SR501",
+      "notes": "Vorder- und Rückseite desselben PIR-Moduls vorhanden, kein zweites Modul. 1 Stück in 001.15 laut PDF S.26."
     },
     {
       "id": "001.16-01",
@@ -400,10 +507,11 @@
         "crate": 2,
         "box": 2
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
       "specifications": {},
-      "part_number": "HW-038"
+      "part_number": "HW-038",
+      "notes": "Zusammen mit einem Funduino-Bodenfeuchtesensor insgesamt 2 Stück in 002.02 laut PDF S.28; zwei unterschiedliche Sensorflächen auf Originalfoto."
     },
     {
       "id": "002.02-02",
@@ -648,11 +756,14 @@
         "crate": 2,
         "box": 12
       },
-      "record_status": "reconstructed",
-      "functional_test": "not_documented",
-      "specifications": {},
+      "record_status": "reviewed",
+      "functional_test": "partial",
+      "specifications": {
+        "diode_test": "OL both directions",
+        "light_response": "resistance increases as illumination decreases"
+      },
       "part_number": "YG1006",
-      "notes": "Typ vermutet; Widerstand steigt bei weniger Licht; Diodentest OL in beiden Richtungen."
+      "notes": "Typ vermutet; Widerstand steigt bei weniger Licht; Diodentest OL in beiden Richtungen. Lichtabhängigkeit vom Nutzer beobachtet; keine kalibrierte Messung und Typ nur vermutet."
     },
     {
       "id": "002.13-01",
@@ -706,14 +817,15 @@
         "crate": 2,
         "box": 14
       },
-      "record_status": "reconstructed",
-      "functional_test": "not_documented",
+      "record_status": "reviewed",
+      "functional_test": "partial",
       "specifications": {
         "measured_forward_voltage_V": 2.6,
         "test_series_resistor_ohm": 1000,
-        "test_supply_V": 3.3
+        "test_supply_V": 3.3,
+        "estimated_test_current_A": 0.0007
       },
-      "notes": "Messung an einer LED; nicht IR."
+      "notes": "Messung an einer LED; nicht IR. Diodentest OL in beiden Richtungen; bei 3,3 V mit 1 kΩ weißes Licht, 2,6 V Durchlassspannung an einem Exemplar (rechnerisch ca. 0,7 mA). Keine Prüfung aller 13."
     },
     {
       "id": "002.15-01",
@@ -837,11 +949,12 @@
         "crate": 2,
         "box": 20
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
       "specifications": {
         "contact_type": "NO"
-      }
+      },
+      "notes": "Schließer (NO) laut Nutzer, PDF S.40."
     },
     {
       "id": "002.20-02",
@@ -853,11 +966,12 @@
         "crate": 2,
         "box": 20
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
       "specifications": {
         "contact_type": "NO"
-      }
+      },
+      "notes": "Schließer (NO) laut Nutzer, PDF S.40."
     },
     {
       "id": "002.20-03",
@@ -869,11 +983,12 @@
         "crate": 2,
         "box": 20
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
       "specifications": {
         "contact_type": "NO"
-      }
+      },
+      "notes": "Schließer (NO) laut Nutzer, PDF S.40."
     },
     {
       "id": "002.20-04",
@@ -885,11 +1000,12 @@
         "crate": 2,
         "box": 20
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
       "specifications": {
         "contact_type": "NO"
-      }
+      },
+      "notes": "Schließer (NO) laut Nutzer, PDF S.40."
     },
     {
       "id": "002.20-05",
@@ -901,11 +1017,12 @@
         "crate": 2,
         "box": 20
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
       "specifications": {
         "contact_type": "NO"
-      }
+      },
+      "notes": "Schließer (NO) laut Nutzer, PDF S.40."
     },
     {
       "id": "002.20-06",
@@ -917,11 +1034,12 @@
         "crate": 2,
         "box": 20
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
       "specifications": {
         "contact_type": "NO"
-      }
+      },
+      "notes": "Schließer (NO) laut Nutzer, PDF S.40."
     },
     {
       "id": "002.20-07",
@@ -1131,13 +1249,13 @@
         "crate": 3,
         "box": 2
       },
-      "record_status": "reconstructed",
-      "functional_test": "not_documented",
+      "record_status": "reviewed",
+      "functional_test": "partial",
       "specifications": {
         "measured_resistance_ohm_approx": 10000,
         "measurement_temperature": "room temperature"
       },
-      "notes": "Nennwert R25 und B-Wert unbestätigt."
+      "notes": "Nennwert R25 und B-Wert unbestätigt. NTC-Verhalten und Raumtemperatur-Messwert vom Nutzer bestätigt, PDF S.41."
     },
     {
       "id": "003.02-02",
@@ -1149,13 +1267,13 @@
         "crate": 3,
         "box": 2
       },
-      "record_status": "reconstructed",
-      "functional_test": "not_documented",
+      "record_status": "reviewed",
+      "functional_test": "partial",
       "specifications": {
         "measured_resistance_ohm_approx": 100000,
         "measurement_temperature": "room temperature"
       },
-      "notes": "Messung am Modul, zusätzliche Beschaltung vorhanden; kein gesicherter R25-Wert."
+      "notes": "Messung am Modul, zusätzliche Beschaltung vorhanden; kein gesicherter R25-Wert. NTC-Verhalten und Raumtemperatur-Messwert vom Nutzer bestätigt, PDF S.41."
     },
     {
       "id": "003.03-01",
@@ -1373,20 +1491,24 @@
         "crate": 3,
         "box": 9
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
       "specifications": {
         "resistance_ohm": 220,
         "elements": 8,
         "topology": "isolated",
         "tolerance_percent": 2,
-        "package": "DIP-16"
+        "package": "DIP-16",
+        "power_per_element_W": 0.25,
+        "row_spacing_mm": 7.62,
+        "tempco_ppm_per_K": 100
       },
       "part_number": "4116R-1-221",
       "manufacturer": "Bourns",
       "sources": [
         "https://www.digikey.com/en/products/detail/bourns-inc/4116R-1-221/158401"
-      ]
+      ],
+      "notes": "17 Gehäuse auf Übersichtsbild; 8 isolierte Widerstände je Gehäuse, kein Common Pin. Daten aus verlinkter DigiKey-Spezifikation."
     },
     {
       "id": "003.10-01",
@@ -1435,7 +1557,7 @@
       "record_status": "reconstructed",
       "functional_test": "not_documented",
       "specifications": {
-        "capacitance_F": 1e-07,
+        "capacitance_F": 1e-7,
         "rated_voltage_V": 63,
         "tolerance_percent": 5
       },
@@ -1470,7 +1592,7 @@
       "record_status": "reconstructed",
       "functional_test": "not_documented",
       "specifications": {
-        "capacitance_F": 1e-07
+        "capacitance_F": 1e-7
       }
     },
     {
@@ -1486,7 +1608,7 @@
       "record_status": "reconstructed",
       "functional_test": "not_documented",
       "specifications": {
-        "capacitance_F": 1e-06
+        "capacitance_F": 0.000001
       },
       "notes": "Gelb; MLCC wahrscheinlich."
     },
@@ -1500,10 +1622,10 @@
         "crate": 3,
         "box": 13
       },
-      "record_status": "reconstructed",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
       "specifications": {},
-      "notes": "Paar für symmetrische ±9 V LM358-Versorgung vorgesehen."
+      "notes": "Paar für symmetrische ±9 V LM358-Versorgung vorgesehen. Besonders wichtig für symmetrische Versorgung der LM358-Schaltungen, ausdrückliche Nutzerangabe PDF S.45."
     },
     {
       "id": "003.13-02",
@@ -1571,7 +1693,7 @@
         "crate": 3,
         "box": 14
       },
-      "record_status": "documented",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
       "specifications": {
         "controller": "SSD1306",
@@ -1596,7 +1718,7 @@
       },
       "part_number": "DFR0486",
       "manufacturer": "DFRobot",
-      "notes": "I2C-Adresse und Funktion ungeprüft.",
+      "notes": "I2C-Adresse und Funktion ungeprüft. 10 Displays in 003.14; 10 zusätzliche Kabel ausdrücklich in 001.14, nicht hier doppelt erfassen.",
       "sources": [
         "https://wiki.dfrobot.com/dfr0486/"
       ]
@@ -1673,10 +1795,10 @@
         "crate": 3,
         "box": 17
       },
-      "record_status": "documented",
+      "record_status": "reviewed",
       "functional_test": "not_documented",
       "specifications": {
-        "capacitance_F": 1e-07,
+        "capacitance_F": 1e-7,
         "rated_voltage_V": 50,
         "dielectric": "X7R",
         "tolerance_percent": 10,
@@ -1685,7 +1807,7 @@
       },
       "part_number": "CM-100N-X7R",
       "manufacturer": "SR Passives",
-      "notes": "Separat von Kondensatorkiste; Menge laut Verpackung."
+      "notes": "Separat von Kondensatorkiste; Menge laut Verpackung. Endgültiger Lagerort 003.17 laut PDF S.51, entgegen vorheriger Absicht, sie der Kondensatorkiste beizumischen."
     },
     {
       "id": "003.18-01",
@@ -1959,7 +2081,8 @@
         "tolerance_percent": 10,
         "lead_pitch_mm": 5.08,
         "mounting": "THT",
-        "polarized": false
+        "polarized": false,
+        "upper_temperature_C_reported": 125
       },
       "variants": [
         {
@@ -2059,7 +2182,7 @@
           "nominal_quantity": 25
         }
       ],
-      "notes": "Originalsortierung erhalten. Modell/elektrische Angaben aus Händlerrecherche, kein Herstellerdatenblatt. Dielektrikum, Temperaturkennlinie, DC-Bias und tatsächliche Stückzahlen unbekannt. Die 100 neuen X7R-Kondensatoren befinden sich separat in 003.17.",
+      "notes": "Originalsortierung erhalten. Modell/elektrische Angaben aus Händlerrecherche, kein Herstellerdatenblatt. Dielektrikum, Temperaturkennlinie, DC-Bias und tatsächliche Stückzahlen unbekannt. Die 100 neuen X7R-Kondensatoren befinden sich separat in 003.17. Obere Nenntemperatur +125 °C laut früherer Händlerrecherche, keine unabhängig bestätigte Herstellerangabe.",
       "sources": [
         "https://www.amazon.de/dp/B09NLZBC7R",
         "https://www.u-buy.ch/en/product/4QVWZFV74-aukenien-24-values-600pcs-ceramic-capacitor-assortment-kit-uf-nf-multilayer-monolithic-assorted-capacitors-from-10pf-to-100nf",
